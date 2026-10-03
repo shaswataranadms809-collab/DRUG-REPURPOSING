@@ -16,7 +16,7 @@ This project shifts the paradigm by introducing an **end-to-end translational bi
 Rather than starting with chemical libraries, the pipeline begins with raw patient/cellular expression patterns to identify high-priority biological vulnerabilities.
 
 * **Data Sourcing:** Retrieved raw time-course transcriptomic datasets (capturing critical intervals at 0h, 6h, 12h, and 24h post-infection) from the **NCBI Gene Expression Omnibus (GEO)** representing host tissues actively challenged by *H. influenzae*.
-* **Differential Gene Expression (DGE):** Implemented an R/Bioconductor pipeline using the `DESeq2` framework to filter and isolate statistically significant genes that spike drastically during peak infection hours.
+* **Differential Gene Expression (DGE):** Implemented an R pipeline using the `DESeq2` framework to filter and isolate statistically significant genes that spike drastically during peak infection hours.
 * **Pathway Enrichment Analysis:** Processed the highly upregulated gene clusters through **KEGG pathway enrichment** via the `clusterProfiler` R package. This isolated a dominant, statistically significant signaling cluster involved in the **"Cytokine-cytokine receptor interaction"** network ($p < 0.05$).
 
 ### Phase 2: Structural Modeling & Active Site Analysis
